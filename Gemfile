@@ -2,7 +2,7 @@
 
 source 'https://rubygems.org'
 
-ruby '4.0.6'
+ruby '4.0.10'
 
 # Ruby 4 no longer ships these as default gems; Fastlane still uses them.
 gem 'abbrev'
